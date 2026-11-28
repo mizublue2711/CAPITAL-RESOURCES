@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://capital-resources.local/config/schemas/master-registry.schema.json",
+  "title": "Capital Master Registry",
+  "description": "Master registry entries for reusable, brand-agnostic assets.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "domain",
+      "category",
+      "slug",
+      "file",
+      "metaFile",
+      "sha256",
+      "hasProgressProp",
+      "locked",
+      "status"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "domain": {
+        "type": "string",
+        "enum": [
+          "3d",
+          "motion",
+          "banner-ui",
+          "topologies",
+          "themes"
+        ]
+      },
+      "category": {
+        "type": "string",
+        "minLength": 1
+      },
+      "slug": {
+        "type": "string",
+        "minLength": 1
+      },
+      "file": {
+        "type": "string",
+        "minLength": 1
+      },
+      "metaFile": {
+        "type": ["string", "null"]
+      },
+      "sha256": {
+        "type": "string",
+        "pattern": "^[a-fA-F0-9]{64}$"
+      },
+      "hasProgressProp": {
+        "type": "boolean"
+      },
+      "locked": {
+        "type": "boolean"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "draft",
+          "approved"
+        ]
+      }
+    }
+  }
+}

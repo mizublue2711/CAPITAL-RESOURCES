@@ -1,0 +1,12 @@
+{
+  "name": "@capital/resources",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Central SSOT Vault for 3D Shaders, Framer Motion, Topologies & Design Tokens",
+  "scripts": {
+    "sync": "node scripts/sync_capital.mjs",
+    "harvest": "node scripts/harvest_projects.mjs",
+    "pull": "node scripts/pull_capital.mjs"
+  }
+}

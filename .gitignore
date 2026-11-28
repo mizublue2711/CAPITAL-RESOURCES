@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+staging_inbox/
+*.bak
+__pycache__/
+*.pyc
+
