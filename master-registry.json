@@ -84,6 +84,18 @@
     "status": "draft"
   },
   {
+    "id": "3d.CircularHaloMirror",
+    "domain": "3d",
+    "category": "general",
+    "slug": "CircularHaloMirror",
+    "file": "registry/3d/general/CircularHaloMirror.tsx",
+    "metaFile": "registry/3d/general/CircularHaloMirror.meta.json",
+    "sha256": "a641dd4d32019645a035796640fb1d5f1391249b77435d2d5cf56c861e28beff",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft"
+  },
+  {
     "id": "3d.constants",
     "domain": "3d",
     "category": "general",
@@ -180,6 +192,18 @@
     "status": "draft"
   },
   {
+    "id": "3d.MatteBasaltPedestal",
+    "domain": "3d",
+    "category": "general",
+    "slug": "MatteBasaltPedestal",
+    "file": "registry/3d/general/MatteBasaltPedestal.tsx",
+    "metaFile": "registry/3d/general/MatteBasaltPedestal.meta.json",
+    "sha256": "5332ebe100550229eaaf53189a654060281bd891fbea522efa77f86fcdbfc3d3",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft"
+  },
+  {
     "id": "3d.MetropolisScene",
     "domain": "3d",
     "category": "general",
@@ -212,6 +236,18 @@
     "metaFile": null,
     "sha256": "019a418dcc693ec28765dd68002768517c9983e069d2f10c1cfd4ba0a75f9a77",
     "hasProgressProp": false,
+    "locked": false,
+    "status": "draft"
+  },
+  {
+    "id": "3d.ObsidianIkebanaBranch",
+    "domain": "3d",
+    "category": "general",
+    "slug": "ObsidianIkebanaBranch",
+    "file": "registry/3d/general/ObsidianIkebanaBranch.tsx",
+    "metaFile": "registry/3d/general/ObsidianIkebanaBranch.meta.json",
+    "sha256": "48501ebd04209d6e0793aaa48de7ceabceebf85e841771d308402210c2091a52",
+    "hasProgressProp": true,
     "locked": false,
     "status": "draft"
   },
