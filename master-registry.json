@@ -156,6 +156,18 @@
     "status": "draft"
   },
   {
+    "id": "3d.FrostedMetricCapsule",
+    "domain": "3d",
+    "category": "general",
+    "slug": "FrostedMetricCapsule",
+    "file": "registry/3d/general/FrostedMetricCapsule.tsx",
+    "metaFile": "registry/3d/general/FrostedMetricCapsule.meta.json",
+    "sha256": "d47f3de1b8a6fc9d0f2e42be2e23ecdd6ef45acd6883e9a2fe3941b89fbd9437",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft"
+  },
+  {
     "id": "3d.InvertedSubStructureModule",
     "domain": "3d",
     "category": "general",
