@@ -60,6 +60,7 @@ CAPITAL-RESOURCES/
 │   │       ├── contract-sample.json
 │   │       ├── index.js
 │   │       ├── locales.json
+│   │       ├── README.md
 │   │       ├── schema.json
 │   │       └── style.css
 │   ├── motion/

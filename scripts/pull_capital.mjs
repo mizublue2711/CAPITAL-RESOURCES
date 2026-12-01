@@ -186,9 +186,16 @@ function handleAdd(registry, targetQuery, options) {
   const lockData = loadLockFile();
   if (!lockData.items) lockData.items = {};
 
+
+
+  // Kiểm tra xem linh kiện có phải là thư mục UAB module không
+  const isUabModule = targetItem.metaFile && targetItem.file.includes(`/${targetItem.slug}/`);
+  const effectiveTargetDir = isUabModule ? path.join(targetDir, targetItem.slug) : targetDir;
+  const effectiveDestFilePath = isUabModule ? path.join(effectiveTargetDir, fileName) : destFilePath;
+
   // Checksum Parity: Kiểm tra xem file đã tồn tại và bị sửa riêng chưa
-  if (fs.existsSync(destFilePath) && !options.force) {
-    const currentSha256 = computeSha256(destFilePath);
+  if (fs.existsSync(effectiveDestFilePath) && !options.force) {
+    const currentSha256 = computeSha256(effectiveDestFilePath);
     const lockEntry = lockData.items[targetItem.id];
 
     if (!lockEntry || currentSha256 !== lockEntry.sha256) {
@@ -197,7 +204,7 @@ function handleAdd(registry, targetQuery, options) {
         status: 'blocked',
         reason: 'LOCAL_MODIFICATION_DETECTED',
         id: targetItem.id,
-        destFile: normalizePath(path.relative(TARGET_CWD, destFilePath)),
+        destFile: normalizePath(path.relative(TARGET_CWD, effectiveDestFilePath)),
         expectedSha256: lockEntry ? lockEntry.sha256 : null,
         actualSha256: currentSha256,
         hint: 'Linh kiện tại dự án con đã bị sửa đổi cục bộ. Dùng cờ --force nếu muốn ghi đè.'
@@ -207,29 +214,44 @@ function handleAdd(registry, targetQuery, options) {
   }
 
   // Zero-Symlink: Sao chép vật lý thực thể
-  fs.mkdirSync(targetDir, { recursive: true });
-  fs.copyFileSync(srcFilePath, destFilePath);
+  fs.mkdirSync(effectiveTargetDir, { recursive: true });
 
-  // Chép file meta kèm theo nếu có
-  let copiedMetaPath = null;
-  if (targetItem.metaFile) {
-    const srcMetaPath = path.resolve(CAPITAL_ROOT, targetItem.metaFile);
-    if (fs.existsSync(srcMetaPath)) {
-      const metaFileName = path.basename(srcMetaPath);
-      const destMetaPath = path.join(targetDir, metaFileName);
-      fs.copyFileSync(srcMetaPath, destMetaPath);
-      copiedMetaPath = normalizePath(path.relative(TARGET_CWD, destMetaPath));
+  if (isUabModule) {
+    // Sao chép toàn bộ các tệp trong thư mục UAB module
+    const srcDir = path.dirname(srcFilePath);
+    const uabFiles = fs.readdirSync(srcDir);
+    for (const uFile of uabFiles) {
+      const sF = path.join(srcDir, uFile);
+      const dF = path.join(effectiveTargetDir, uFile);
+      if (fs.statSync(sF).isFile()) {
+        fs.copyFileSync(sF, dF);
+      }
+    }
+  } else {
+    fs.copyFileSync(srcFilePath, effectiveDestFilePath);
+    if (targetItem.metaFile) {
+      const srcMetaPath = path.resolve(CAPITAL_ROOT, targetItem.metaFile);
+      if (fs.existsSync(srcMetaPath)) {
+        const metaFileName = path.basename(srcMetaPath);
+        const destMetaPath = path.join(effectiveTargetDir, metaFileName);
+        fs.copyFileSync(srcMetaPath, destMetaPath);
+      }
     }
   }
 
+  const copiedMetaPath = targetItem.metaFile
+    ? normalizePath(path.relative(TARGET_CWD, path.join(effectiveTargetDir, path.basename(targetItem.metaFile))))
+    : null;
+
   // Cập nhật .capital-lock.json
-  const finalSha256 = computeSha256(destFilePath);
+  const finalSha256 = computeSha256(effectiveDestFilePath);
   lockData.items[targetItem.id] = {
     id: targetItem.id,
     domain: targetItem.domain,
     slug: targetItem.slug,
     adapter: adapterKey,
-    file: normalizePath(path.relative(TARGET_CWD, destFilePath)),
+    file: normalizePath(path.relative(TARGET_CWD, effectiveDestFilePath)),
+    installedPath: normalizePath(path.relative(TARGET_CWD, isUabModule ? effectiveTargetDir : effectiveDestFilePath)),
     metaFile: copiedMetaPath,
     sha256: finalSha256,
     updatedAt: new Date().toISOString()
@@ -257,7 +279,8 @@ function handleAdd(registry, targetQuery, options) {
     id: targetItem.id,
     domain: targetItem.domain,
     adapter: adapterKey,
-    file: normalizePath(path.relative(TARGET_CWD, destFilePath)),
+    file: normalizePath(path.relative(TARGET_CWD, effectiveDestFilePath)),
+    installedPath: normalizePath(path.relative(TARGET_CWD, isUabModule ? effectiveTargetDir : effectiveDestFilePath)),
     metaFile: copiedMetaPath,
     sha256: finalSha256,
     agentInstruction: adapterConfig.instruction,
