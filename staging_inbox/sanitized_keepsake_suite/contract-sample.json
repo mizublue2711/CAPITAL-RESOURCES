@@ -1,0 +1,161 @@
+{
+  "containerSelector": "#zone-adaptive-banners",
+  "title": {
+    "en": "Universal Adaptive Banner Suite",
+    "vi": "Bộ Sưu Tập Banner Thích Ứng Toàn Diện",
+    "ko": "유니버설 어댑티브 배너 스위트"
+  },
+  "description": {
+    "en": "Standard 11-ratio adaptive marketing banner matrix with fluid container query telemetry and 3D folding inspection.",
+    "vi": "Ma trận banner marketing 11 tỷ lệ quy chuẩn với telemetry container query linh hoạt và chế độ gập 3D.",
+    "ko": "유동적 컨테이너 쿼리 텔레메트리와 3D 폴딩 뷰를 지원하는 11종 표준 반응형 마케팅 배너 매트릭스."
+  },
+  "sourceBadge": "MASTER CANVAS 1:1",
+  "coverBadge": "11 PLACEMENTS",
+  "lang": "en",
+  "placements": [
+    {
+      "id": "story_9_16",
+      "label": "Vertical Story (9:16)",
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9/16",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "420KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "portrait_4_5",
+      "label": "Social Feed Portrait (4:5)",
+      "width": 1080,
+      "height": 1350,
+      "aspectRatio": "4/5",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "380KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "feed_4_5_compact",
+      "label": "Compact Feed (4:5)",
+      "width": 800,
+      "height": 1000,
+      "aspectRatio": "4/5",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "290KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "display_4_5",
+      "label": "Display Ad (4:5)",
+      "width": 960,
+      "height": 1200,
+      "aspectRatio": "4/5",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "310KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "square_1_1",
+      "label": "Square Display (1:1)",
+      "width": 1080,
+      "height": 1080,
+      "aspectRatio": "1/1",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "340KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "square_1_1_alt",
+      "label": "Market Square (1:1)",
+      "width": 1200,
+      "height": 1200,
+      "aspectRatio": "1/1",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "395KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "landscape_191_1",
+      "label": "Landscape Hero (1.91:1)",
+      "width": 1200,
+      "height": 628,
+      "aspectRatio": "1.91/1",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "320KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "banner_wide_223_1",
+      "label": "Wide Billboard (2.23:1)",
+      "width": 1250,
+      "height": 560,
+      "aspectRatio": "2.23/1",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "350KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "thumb_3_2",
+      "label": "Display Thumbnail (3:2)",
+      "width": 600,
+      "height": 400,
+      "aspectRatio": "3/2",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "180KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "banner_header_4_1",
+      "label": "Header Ribbon (4:1)",
+      "width": 1200,
+      "height": 300,
+      "aspectRatio": "4/1",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "190KB",
+        "safeZonePassed": true
+      }
+    },
+    {
+      "id": "micro_card",
+      "label": "Micro Widget",
+      "width": 314,
+      "height": 300,
+      "aspectRatio": "1/1",
+      "previewUrl": "",
+      "psdUrl": "",
+      "specs": {
+        "fileWeight": "95KB",
+        "safeZonePassed": true
+      }
+    }
+  ]
+}

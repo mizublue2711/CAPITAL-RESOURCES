@@ -2,16 +2,17 @@
   "$schema": "./config/schemas/state.schema.json",
   "project": "CAPITAL-RESOURCES",
   "version": "1.0.0",
-  "lastUpdated": "2026-12-01T14:25:00Z",
+  "lastUpdated": "2026-12-01T14:58:00Z",
   "currentTask": {
-    "directiveId": "DIR-HARVEST-BANNER-KEEPSAKE-SUITE-017",
-    "phase": "PHASE_1_HARVEST",
+    "directiveId": "DIR-SANITIZE-BANNER-KEEPSAKE-SUITE-018",
+    "phase": "PHASE_2_SANITIZE",
     "status": "IN_PROGRESS",
     "activeBranch": "feat/banner-ui-keepsake-suite",
-    "completedSteps": [],
-    "currentStep": "HARVEST_AND_ISOLATE_SHOWCASE_RAW_BLOCKS",
+    "completedSteps": [
+      "PHASE_1_HARVEST_AND_ISOLATE_RAW_BLOCKS"
+    ],
+    "currentStep": "SANITIZE_BRAND_IP_AND_BUILD_PURE_MODULE",
     "pendingSteps": [
-      "PHASE_2_SANITIZE_BRAND_IP_AND_DYNAMIC_CONTRACT",
       "PHASE_3_PACKAGE_UAB_AND_LOCK_SHA256",
       "PHASE_4_VERIFY_ADAPTER_PULL"
     ]
@@ -22,4 +23,5 @@
     "strictZeroBrandIp": true
   }
 }
+
 

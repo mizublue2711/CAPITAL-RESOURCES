@@ -220,6 +220,11 @@ CAPITAL-RESOURCES/
 │   │   ├── keepsake-folder.raw.css
 │   │   ├── keepsake-folder.raw.js
 │   │   └── locales.raw.json
+│   ├── sanitized_keepsake_suite/
+│   │   ├── contract-sample.json
+│   │   ├── index.js
+│   │   ├── locales.json
+│   │   └── style.css
 │   └── conflict-plan.json
 ├── .gitignore
 ├── AGENT.md
