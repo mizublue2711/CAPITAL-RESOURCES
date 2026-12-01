@@ -1,0 +1,172 @@
+{
+  "engine_version": "1.0.0",
+  "workflow_b_keepsake": {
+    "title": "XEXYMIX Black Label 360N Leggings",
+    "source_master": "11_40462_261106_젝시믹스.psd",
+    "total_dimensions": 11,
+    "engine_highlights": [
+      "Clean Right-Angle Callout Lines (Zero Messy Diagonals)",
+      "100% Clear Product View (No Text Covering Apparel)",
+      "Seamless Soft Background Extension for Wide Banners",
+      "100% Brand-Safe: Zero AI Watermarks"
+    ],
+    "placements": [
+      {
+        "id": "01",
+        "name": "Meta Story",
+        "ratio": "9:16",
+        "resolution": "1440x2560",
+        "file": "deliverables/task1_xexymix/01_meta_story_1440x2560.jpg"
+      },
+      {
+        "id": "02",
+        "name": "Meta Feed",
+        "ratio": "4:5",
+        "resolution": "1440x1800",
+        "file": "deliverables/task1_xexymix/02_meta_feed_1440x1800.jpg"
+      },
+      {
+        "id": "03",
+        "name": "Kakao Feed",
+        "ratio": "4:5",
+        "resolution": "800x1000",
+        "file": "deliverables/task1_xexymix/03_kakao_feed_800x1000.jpg"
+      },
+      {
+        "id": "04",
+        "name": "Google DA",
+        "ratio": "4:5",
+        "resolution": "960x1200",
+        "file": "deliverables/task1_xexymix/04_google_da_960x1200.jpg"
+      },
+      {
+        "id": "05",
+        "name": "Google Square",
+        "ratio": "1:1",
+        "resolution": "1200x1200",
+        "file": "deliverables/task1_xexymix/05_google_square_1200x1200.jpg"
+      },
+      {
+        "id": "06",
+        "name": "Naver Square",
+        "ratio": "1:1",
+        "resolution": "1200x1200",
+        "file": "deliverables/task1_xexymix/06_naver_square_1200x1200.jpg"
+      },
+      {
+        "id": "07",
+        "name": "Google Landscape",
+        "ratio": "1.91:1",
+        "resolution": "1200x628",
+        "file": "deliverables/task1_xexymix/07_google_landscape_1200x628.jpg"
+      },
+      {
+        "id": "08",
+        "name": "Naver Wide",
+        "ratio": "2.23:1",
+        "resolution": "1250x560",
+        "file": "deliverables/task1_xexymix/08_naver_wide_1250x560.jpg"
+      },
+      {
+        "id": "09",
+        "name": "Naver Thumbnail",
+        "ratio": "3:2",
+        "resolution": "342x228",
+        "file": "deliverables/task1_xexymix/09_naver_thumb_342x228.jpg"
+      },
+      {
+        "id": "10",
+        "name": "Naver Smart Channel",
+        "ratio": "13:14",
+        "resolution": "260x280",
+        "file": "deliverables/task1_xexymix/10_naver_smart_channel_260x280.jpg"
+      },
+      {
+        "id": "11",
+        "name": "Kakao Bizboard",
+        "ratio": "Micro",
+        "resolution": "314x300",
+        "file": "deliverables/task1_xexymix/11_kakao_bizboard_314x300.jpg"
+      }
+    ]
+  },
+  "placements": [
+    {
+      "id": "01",
+      "name": "Meta Story",
+      "ratio": "9:16",
+      "resolution": "1440x2560",
+      "file": "deliverables/task1_xexymix/01_meta_story_1440x2560.jpg"
+    },
+    {
+      "id": "02",
+      "name": "Meta Feed",
+      "ratio": "4:5",
+      "resolution": "1440x1800",
+      "file": "deliverables/task1_xexymix/02_meta_feed_1440x1800.jpg"
+    },
+    {
+      "id": "03",
+      "name": "Kakao Feed",
+      "ratio": "4:5",
+      "resolution": "800x1000",
+      "file": "deliverables/task1_xexymix/03_kakao_feed_800x1000.jpg"
+    },
+    {
+      "id": "04",
+      "name": "Google DA",
+      "ratio": "4:5",
+      "resolution": "960x1200",
+      "file": "deliverables/task1_xexymix/04_google_da_960x1200.jpg"
+    },
+    {
+      "id": "05",
+      "name": "Google Square",
+      "ratio": "1:1",
+      "resolution": "1200x1200",
+      "file": "deliverables/task1_xexymix/05_google_square_1200x1200.jpg"
+    },
+    {
+      "id": "06",
+      "name": "Naver Square",
+      "ratio": "1:1",
+      "resolution": "1200x1200",
+      "file": "deliverables/task1_xexymix/06_naver_square_1200x1200.jpg"
+    },
+    {
+      "id": "07",
+      "name": "Google Landscape",
+      "ratio": "1.91:1",
+      "resolution": "1200x628",
+      "file": "deliverables/task1_xexymix/07_google_landscape_1200x628.jpg"
+    },
+    {
+      "id": "08",
+      "name": "Naver Wide",
+      "ratio": "2.23:1",
+      "resolution": "1250x560",
+      "file": "deliverables/task1_xexymix/08_naver_wide_1250x560.jpg"
+    },
+    {
+      "id": "09",
+      "name": "Naver Thumbnail",
+      "ratio": "3:2",
+      "resolution": "342x228",
+      "file": "deliverables/task1_xexymix/09_naver_thumb_342x228.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Naver Smart Channel",
+      "ratio": "13:14",
+      "resolution": "260x280",
+      "file": "deliverables/task1_xexymix/10_naver_smart_channel_260x280.jpg"
+    },
+    {
+      "id": "11",
+      "name": "Kakao Bizboard",
+      "ratio": "Micro",
+      "resolution": "314x300",
+      "file": "deliverables/task1_xexymix/11_kakao_bizboard_314x300.jpg"
+    }
+  ]
+}
