@@ -67,9 +67,74 @@ for (const domain of DOMAINS) {
     continue;
   }
 
+  // Kiểm tra các thư mục module UAB có companion <folder>.meta.json
+  const uabModuleDirs = new Set();
+  const domainEntries = fs.readdirSync(domainDir, { withFileTypes: true });
+  for (const entry of domainEntries) {
+    if (entry.isDirectory()) {
+      const subDir = path.join(domainDir, entry.name);
+      const metaName = `${entry.name}.meta.json`;
+      const metaPath = path.join(subDir, metaName);
+      if (fs.existsSync(metaPath)) {
+        try {
+          const metaData = JSON.parse(fs.readFileSync(metaPath, 'utf-8'));
+          if (metaData.entry && metaData.entry.script) {
+            uabModuleDirs.add(subDir);
+            const scriptFile = path.join(subDir, metaData.entry.script);
+            const relPath = normalizePath(path.relative(ROOT_DIR, scriptFile));
+            const metaRelPath = normalizePath(path.relative(ROOT_DIR, metaPath));
+            const id = metaData.id || `${domain}.${entry.name}`;
+            const category = metaData.category || 'general';
+            const slug = metaData.slug || entry.name;
+
+            const fileBuffer = fs.readFileSync(scriptFile);
+            const fileText = fileBuffer.toString('utf-8');
+            const sha256 = crypto.createHash('sha256').update(fileBuffer).digest('hex');
+
+            if (GSAP_PATTERN.test(fileText)) {
+              violations.push({ id, file: relPath, reason: 'FORBIDDEN_GSAP_DETECTED' });
+            }
+
+            const prevItem = existingMap.get(id);
+            const isLocked = prevItem?.locked === true;
+            if (isLocked && prevItem.sha256 && prevItem.sha256 !== sha256 && !hasUnlockToken) {
+              violations.push({ id, file: relPath, reason: 'LOCKED_PROTOTYPE_MODIFIED', previousSha256: prevItem.sha256, currentSha256: sha256 });
+            }
+
+            const hasProgressProp = PROGRESS_PROP_PATTERN.test(fileText);
+            items.push({
+              id,
+              domain,
+              category,
+              slug,
+              file: relPath,
+              metaFile: metaRelPath,
+              sha256,
+              hasProgressProp,
+              locked: isLocked,
+              status: prevItem?.status ?? 'draft'
+            });
+          }
+        } catch (err) {
+          console.warn(`[WARN] Lỗi khi đọc meta ${metaPath}: ${err.message}`);
+        }
+        }
+      }
+  }
+
   const allFiles = collectFiles(domainDir);
 
   for (const fullPath of allFiles) {
+    // Bỏ qua các file bên trong thư mục module UAB đã được xử lý
+    let insideUab = false;
+    for (const mDir of uabModuleDirs) {
+      if (fullPath.startsWith(mDir + path.sep)) {
+        insideUab = true;
+        break;
+      }
+    }
+    if (insideUab) continue;
+
     const fileName = path.basename(fullPath);
     const ext = path.extname(fullPath);
 

@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BannerKeepsakeConfigSchema",
+  "type": "object",
+  "required": ["containerSelector", "title", "lang", "placements"],
+  "properties": {
+    "containerSelector": { "type": "string" },
+    "title": {
+      "type": "object",
+      "required": ["en", "vi"],
+      "properties": {
+        "en": { "type": "string" },
+        "vi": { "type": "string" },
+        "ko": { "type": "string" }
+      }
+    },
+    "description": { "type": "object" },
+    "sourceBadge": { "type": "string" },
+    "coverBadge": { "type": "string" },
+    "lang": { "type": "string", "enum": ["vi", "en", "ko"] },
+    "placements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "width", "height", "aspectRatio", "previewUrl"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "width": { "type": "number" },
+          "height": { "type": "number" },
+          "aspectRatio": { "type": "string" },
+          "previewUrl": { "type": "string" },
+          "psdUrl": { "type": "string" }
+        }
+      }
+    }
+  }
+}

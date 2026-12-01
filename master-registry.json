@@ -480,6 +480,18 @@
     "status": "draft"
   },
   {
+    "id": "banner-ui.banner-keepsake-suite",
+    "domain": "banner-ui",
+    "category": "showcase",
+    "slug": "banner-keepsake-suite",
+    "file": "registry/banner-ui/banner-keepsake-suite/index.js",
+    "metaFile": "registry/banner-ui/banner-keepsake-suite/banner-keepsake-suite.meta.json",
+    "sha256": "718bbd26c5f07b4238a6300d602cfa833d1b91bddc742db929da166173bd9b79",
+    "hasProgressProp": false,
+    "locked": false,
+    "status": "draft"
+  },
+  {
     "id": "motion.AgentWorkbenchTopology",
     "domain": "motion",
     "category": "general",

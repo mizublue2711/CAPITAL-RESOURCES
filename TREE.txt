@@ -55,6 +55,13 @@ CAPITAL-RESOURCES/
 │   │       ├── types.ts
 │   │       └── ViewportOverlay.tsx
 │   ├── banner-ui/
+│   │   └── banner-keepsake-suite/
+│   │       ├── banner-keepsake-suite.meta.json
+│   │       ├── contract-sample.json
+│   │       ├── index.js
+│   │       ├── locales.json
+│   │       ├── schema.json
+│   │       └── style.css
 │   ├── motion/
 │   │   └── general/
 │   │       ├── AgentWorkbenchTopology.tsx
@@ -214,17 +221,6 @@ CAPITAL-RESOURCES/
 │   │       ├── ARTIFICIAL-CRAFT_2f447855_VolumetricFogHUD.tsx
 │   │       └── auto-video-remotion_6e0ff61b_VolumetricFogHUD.tsx
 │   ├── coupled/
-│   ├── harvest_keepsake_suite/
-│   │   ├── assembly-stage.raw.css
-│   │   ├── contract-sample.raw.json
-│   │   ├── keepsake-folder.raw.css
-│   │   ├── keepsake-folder.raw.js
-│   │   └── locales.raw.json
-│   ├── sanitized_keepsake_suite/
-│   │   ├── contract-sample.json
-│   │   ├── index.js
-│   │   ├── locales.json
-│   │   └── style.css
 │   └── conflict-plan.json
 ├── .gitignore
 ├── AGENT.md

@@ -1,0 +1,32 @@
+{
+  "id": "banner-ui.banner-keepsake-suite",
+  "domain": "banner-ui",
+  "category": "showcase",
+  "slug": "banner-keepsake-suite",
+  "version": "1.0.0",
+  "type": "UAB_VANILLA_WEB_MODULE",
+  "entry": {
+    "script": "index.js",
+    "style": "style.css",
+    "locales": "locales.json",
+    "contract": "schema.json"
+  },
+  "styling": {
+    "cssVariables": [
+      "--cap-folder-bg",
+      "--cap-card-bg",
+      "--cap-card-border",
+      "--cap-accent-cyan",
+      "--cap-accent-amber",
+      "--cap-radius-sm",
+      "--cap-radius-md"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "hasResizeObserver": true,
+    "has3dFlip": true,
+    "multiLanguage": ["vi", "en", "ko"]
+  }
+}
