@@ -157,8 +157,14 @@ CAPITAL-RESOURCES/
 │   │   ├── DigitRoll.tsx
 │   │   ├── DustField.meta.json
 │   │   ├── DustField.tsx
+│   │   ├── LumaBurnTransition.meta.json
+│   │   ├── LumaBurnTransition.tsx
+│   │   ├── ScrambleTextMatrix.meta.json
+│   │   ├── ScrambleTextMatrix.tsx
 │   │   ├── SpotlightSweep.meta.json
-│   │   └── SpotlightSweep.tsx
+│   │   ├── SpotlightSweep.tsx
+│   │   ├── TextAsMask.meta.json
+│   │   └── TextAsMask.tsx
 │   ├── themes/
 │   └── topologies/
 │       └── packaging/
@@ -168,8 +174,11 @@ CAPITAL-RESOURCES/
 ├── Restore/
 ├── scripts/
 │   ├── tools/
+│   │   ├── beat_quantizer.mjs
 │   │   ├── exposure_check.py
-│   │   └── layout_qa_probe.mjs
+│   │   ├── gpu_guard.py
+│   │   ├── layout_qa_probe.mjs
+│   │   └── render_supersampled.sh
 │   ├── generate_repo_tree.py
 │   ├── harvest_projects.mjs
 │   ├── pull_capital.mjs

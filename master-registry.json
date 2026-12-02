@@ -1144,6 +1144,19 @@
     "tier": "tier-1-universal"
   },
   {
+    "id": "motion.LumaBurnTransition",
+    "domain": "motion",
+    "category": "general",
+    "slug": "LumaBurnTransition",
+    "file": "registry/motion/LumaBurnTransition.tsx",
+    "metaFile": "registry/motion/LumaBurnTransition.meta.json",
+    "sha256": "51332e3aeea078c8f396203abb9d92215589cf3b3328c2db360bb75de9384aba",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
     "id": "motion.MacCodeEditor",
     "domain": "motion",
     "category": "general",
@@ -1417,6 +1430,19 @@
     "tier": "tier-1-universal"
   },
   {
+    "id": "motion.ScrambleTextMatrix",
+    "domain": "motion",
+    "category": "general",
+    "slug": "ScrambleTextMatrix",
+    "file": "registry/motion/ScrambleTextMatrix.tsx",
+    "metaFile": "registry/motion/ScrambleTextMatrix.meta.json",
+    "sha256": "e9e5157246c786767dc5e38733658d2df96d7eae3dec4f6eb38d0c1cbf52235c",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
     "id": "motion.ScrollDirectorSection",
     "domain": "motion",
     "category": "general",
@@ -1567,6 +1593,19 @@
     "file": "registry/motion/general/SwissGridHUD.tsx",
     "metaFile": null,
     "sha256": "22a52126ceadde674958d1ff75349648a18692182864bed0c488fae9f96a46b1",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
+    "id": "motion.TextAsMask",
+    "domain": "motion",
+    "category": "general",
+    "slug": "TextAsMask",
+    "file": "registry/motion/TextAsMask.tsx",
+    "metaFile": "registry/motion/TextAsMask.meta.json",
+    "sha256": "fc475e8cc07bfe060d8c3dd87fe679cadc5d62bce06ed115ba7eec301906f291",
     "hasProgressProp": true,
     "locked": false,
     "status": "draft",

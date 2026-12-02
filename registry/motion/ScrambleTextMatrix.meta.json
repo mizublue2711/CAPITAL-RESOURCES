@@ -1,0 +1,20 @@
+{
+  "id": "motion.ScrambleTextMatrix",
+  "domain": "motion",
+  "category": "typography-effects",
+  "slug": "ScrambleTextMatrix",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "hasProgressProp": true,
+  "styling": {
+    "cssVariables": [
+      "--cap-accent-cyan",
+      "--cap-font-mono"
+    ]
+  },
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "deterministic": true
+  }
+}
