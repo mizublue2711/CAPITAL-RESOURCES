@@ -64,89 +64,97 @@ CAPITAL-RESOURCES/
 │   │       ├── schema.json
 │   │       └── style.css
 │   ├── motion/
-│   │   └── general/
-│   │       ├── AgentWorkbenchTopology.tsx
-│   │       ├── AnomalousNoiseField.tsx
-│   │       ├── AppMockup3D.tsx
-│   │       ├── ArtificialCraftScene.tsx
-│   │       ├── AutomationCockpit.tsx
-│   │       ├── BackToTop.tsx
-│   │       ├── BatchProductionModal.tsx
-│   │       ├── BentoGrid.tsx
-│   │       ├── BentoGrid3D.tsx
-│   │       ├── BlueprintLibrary.tsx
-│   │       ├── BottomSheetDrawerReveal.tsx
-│   │       ├── BrutalistLogo.tsx
-│   │       ├── ChaiDynamicSubtitle.tsx
-│   │       ├── ChaiTopBanner.tsx
-│   │       ├── CraftStudioConfigurator.tsx
-│   │       ├── CyberneticHUDLayer.tsx
-│   │       ├── CyberpunkMatrixBg.tsx
-│   │       ├── DualEngineCard.tsx
-│   │       ├── DynamicSectionRenderer.tsx
-│   │       ├── ExpandingAccordionGrid.tsx
-│   │       ├── Experts.tsx
-│   │       ├── FxHandover_PhoneBurst.tsx
-│   │       ├── FxMascotRunTrail.tsx
-│   │       ├── FxScholarship_CoinExplosion.tsx
-│   │       ├── FxStudy_IdeaPop.tsx
-│   │       ├── HeadlessSwarmSection.tsx
-│   │       ├── Hero.tsx
-│   │       ├── HeroHeadlineStage.tsx
-│   │       ├── HolographicBlueprintBg.tsx
-│   │       ├── HyperdriveGridBg.tsx
-│   │       ├── HyperspeedWarpBackground.tsx
-│   │       ├── InfiniteContinuousLoopScene.tsx
-│   │       ├── InteractiveNodeMatrix.tsx
-│   │       ├── IsometricGridBg.tsx
-│   │       ├── IsometricMatrix3D.tsx
-│   │       ├── KineticStaggerWrapper.tsx
-│   │       ├── KineticTrajectoryLaunch.tsx
-│   │       ├── KineticTypography.tsx
-│   │       ├── KoreanAmbientBackground.tsx
-│   │       ├── LegoVideoOrchestrator.tsx
-│   │       ├── LogarithmicShellScene.tsx
-│   │       ├── LogarithmicSpiral3D.tsx
-│   │       ├── MacCodeEditor.tsx
-│   │       ├── MarqueeTicker.tsx
-│   │       ├── MasterCompositeScene.tsx
-│   │       ├── MasterDirectorScene.tsx
-│   │       ├── MenuSlotSnapBounce.tsx
-│   │       ├── MetricBadge.tsx
-│   │       ├── Navbar.tsx
-│   │       ├── NumberTicker.tsx
-│   │       ├── OrbitalSwapWrapper.tsx
-│   │       ├── ParticleTunnelBg.tsx
-│   │       ├── PerspectiveCard.tsx
-│   │       ├── PreloaderStage.tsx
-│   │       ├── PropAnimatedHeroPhone.tsx
-│   │       ├── PropChalkboardMath.tsx
-│   │       ├── PropPhoneScreenUI.tsx
-│   │       ├── PropScholarshipCounter.tsx
-│   │       ├── PylonIllustrationStage.tsx
-│   │       ├── QuantumWaveformBg.tsx
-│   │       ├── RemotionAdapter.tsx
-│   │       ├── RubikCube3D.tsx
-│   │       ├── Scene3ActiveLoop.tsx
-│   │       ├── ScrollDirectorSection.tsx
-│   │       ├── Seq2_ClassroomHandover.tsx
-│   │       ├── Seq6_FintechCelebration.tsx
-│   │       ├── ShowcasePage.tsx
-│   │       ├── ShowcaseProjectCard.tsx
-│   │       ├── SpatialCameraDolly.tsx
-│   │       ├── SpringBurstWrapper.tsx
-│   │       ├── StandaloneLabSection.tsx
-│   │       ├── StickyStackContainer.tsx
-│   │       ├── StudyGearConvergenceScene.tsx
-│   │       ├── SwissGridHUD.tsx
-│   │       ├── TextReveal.tsx
-│   │       ├── Transitions.tsx
-│   │       ├── VolumetricFogHUD.tsx
-│   │       ├── VortexSuckWrapper.tsx
-│   │       ├── WebsiteShowcase.tsx
-│   │       ├── WorkflowCarousel3D.tsx
-│   │       ├── WorkflowSvgCanvas.tsx
-│   │       └── ZeroGFloatWrapper.tsx
+│   │   ├── general/
+│   │   │   ├── AgentWorkbenchTopology.tsx
+│   │   │   ├── AnomalousNoiseField.tsx
+│   │   │   ├── AppMockup3D.tsx
+│   │   │   ├── ArtificialCraftScene.tsx
+│   │   │   ├── AutomationCockpit.tsx
+│   │   │   ├── BackToTop.tsx
+│   │   │   ├── BatchProductionModal.tsx
+│   │   │   ├── BentoGrid.tsx
+│   │   │   ├── BentoGrid3D.tsx
+│   │   │   ├── BlueprintLibrary.tsx
+│   │   │   ├── BottomSheetDrawerReveal.tsx
+│   │   │   ├── BrutalistLogo.tsx
+│   │   │   ├── ChaiDynamicSubtitle.tsx
+│   │   │   ├── ChaiTopBanner.tsx
+│   │   │   ├── CraftStudioConfigurator.tsx
+│   │   │   ├── CyberneticHUDLayer.tsx
+│   │   │   ├── CyberpunkMatrixBg.tsx
+│   │   │   ├── DualEngineCard.tsx
+│   │   │   ├── DynamicSectionRenderer.tsx
+│   │   │   ├── ExpandingAccordionGrid.tsx
+│   │   │   ├── Experts.tsx
+│   │   │   ├── FxHandover_PhoneBurst.tsx
+│   │   │   ├── FxMascotRunTrail.tsx
+│   │   │   ├── FxScholarship_CoinExplosion.tsx
+│   │   │   ├── FxStudy_IdeaPop.tsx
+│   │   │   ├── HeadlessSwarmSection.tsx
+│   │   │   ├── Hero.tsx
+│   │   │   ├── HeroHeadlineStage.tsx
+│   │   │   ├── HolographicBlueprintBg.tsx
+│   │   │   ├── HyperdriveGridBg.tsx
+│   │   │   ├── HyperspeedWarpBackground.tsx
+│   │   │   ├── InfiniteContinuousLoopScene.tsx
+│   │   │   ├── InteractiveNodeMatrix.tsx
+│   │   │   ├── IsometricGridBg.tsx
+│   │   │   ├── IsometricMatrix3D.tsx
+│   │   │   ├── KineticStaggerWrapper.tsx
+│   │   │   ├── KineticTrajectoryLaunch.tsx
+│   │   │   ├── KineticTypography.tsx
+│   │   │   ├── KoreanAmbientBackground.tsx
+│   │   │   ├── LegoVideoOrchestrator.tsx
+│   │   │   ├── LogarithmicShellScene.tsx
+│   │   │   ├── LogarithmicSpiral3D.tsx
+│   │   │   ├── MacCodeEditor.tsx
+│   │   │   ├── MarqueeTicker.tsx
+│   │   │   ├── MasterCompositeScene.tsx
+│   │   │   ├── MasterDirectorScene.tsx
+│   │   │   ├── MenuSlotSnapBounce.tsx
+│   │   │   ├── MetricBadge.tsx
+│   │   │   ├── Navbar.tsx
+│   │   │   ├── NumberTicker.tsx
+│   │   │   ├── OrbitalSwapWrapper.tsx
+│   │   │   ├── ParticleTunnelBg.tsx
+│   │   │   ├── PerspectiveCard.tsx
+│   │   │   ├── PreloaderStage.tsx
+│   │   │   ├── PropAnimatedHeroPhone.tsx
+│   │   │   ├── PropChalkboardMath.tsx
+│   │   │   ├── PropPhoneScreenUI.tsx
+│   │   │   ├── PropScholarshipCounter.tsx
+│   │   │   ├── PylonIllustrationStage.tsx
+│   │   │   ├── QuantumWaveformBg.tsx
+│   │   │   ├── RemotionAdapter.tsx
+│   │   │   ├── RubikCube3D.tsx
+│   │   │   ├── Scene3ActiveLoop.tsx
+│   │   │   ├── ScrollDirectorSection.tsx
+│   │   │   ├── Seq2_ClassroomHandover.tsx
+│   │   │   ├── Seq6_FintechCelebration.tsx
+│   │   │   ├── ShowcasePage.tsx
+│   │   │   ├── ShowcaseProjectCard.tsx
+│   │   │   ├── SpatialCameraDolly.tsx
+│   │   │   ├── SpringBurstWrapper.tsx
+│   │   │   ├── StandaloneLabSection.tsx
+│   │   │   ├── StickyStackContainer.tsx
+│   │   │   ├── StudyGearConvergenceScene.tsx
+│   │   │   ├── SwissGridHUD.tsx
+│   │   │   ├── TextReveal.tsx
+│   │   │   ├── Transitions.tsx
+│   │   │   ├── VolumetricFogHUD.tsx
+│   │   │   ├── VortexSuckWrapper.tsx
+│   │   │   ├── WebsiteShowcase.tsx
+│   │   │   ├── WorkflowCarousel3D.tsx
+│   │   │   ├── WorkflowSvgCanvas.tsx
+│   │   │   └── ZeroGFloatWrapper.tsx
+│   │   ├── BlurZoomTransition.meta.json
+│   │   ├── BlurZoomTransition.tsx
+│   │   ├── DigitRoll.meta.json
+│   │   ├── DigitRoll.tsx
+│   │   ├── DustField.meta.json
+│   │   ├── DustField.tsx
+│   │   ├── SpotlightSweep.meta.json
+│   │   └── SpotlightSweep.tsx
 │   ├── themes/
 │   └── topologies/
 │       └── packaging/

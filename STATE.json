@@ -2,20 +2,21 @@
   "$schema": "./config/schemas/state.schema.json",
   "project": "CAPITAL-RESOURCES",
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T08:25:00Z",
+  "lastUpdated": "2026-12-02T08:45:00Z",
   "currentTask": {
-    "directiveId": "DIR-UPGRADE-SYNC-DUAL-TIER-GSAP-023",
+    "directiveId": "DIR-HARVEST-MOTION-PRIMITIVES-BATCH2-REV2-024",
     "assignedWorker": "AI Worker (Cline)",
-    "phase": "UPGRADE_SYNC_DUAL_TIER_GSAP",
+    "phase": "PHASE_2_HARVEST_MOTION_PRIMITIVES_DUAL_TIER",
     "status": "COMPLETED",
-    "activeBranch": "main",
+    "activeBranch": "feat/motion-primitives-batch2",
     "completedSteps": [
-      "UPGRADE_SYNC_CAPITAL_SCRIPT",
-      "VERIFY_EXISTING_SYNC_ZERO_REGRESSION",
-      "RUN_TEST_CASE_A_AND_B",
-      "UPDATE_TREE_WHITELIST_AND_COMMIT"
+      "DIR-UPGRADE-SYNC-DUAL-TIER-GSAP-023",
+      "MOLD_4_MOTION_PRIMITIVES_AND_METAS",
+      "SYNC_AND_VERIFY_TIER1_CLASSIFICATION",
+      "RUN_QA_GATES",
+      "UPDATE_TREE_AND_MERGE"
     ],
-    "currentStep": "PHASE_COMPLETED",
+    "currentStep": "ALL_TASKS_COMPLETED",
     "pendingSteps": [],
     "pendingApprovals": {
       "requiresHumanReview": false,

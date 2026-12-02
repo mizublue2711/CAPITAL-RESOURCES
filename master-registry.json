@@ -663,6 +663,19 @@
     "tier": "tier-1-universal"
   },
   {
+    "id": "motion.BlurZoomTransition",
+    "domain": "motion",
+    "category": "general",
+    "slug": "BlurZoomTransition",
+    "file": "registry/motion/BlurZoomTransition.tsx",
+    "metaFile": "registry/motion/BlurZoomTransition.meta.json",
+    "sha256": "b4022c52b52a5755973519b3ddc4748060d3c512be39c7a9fbfff7ebe7c01894",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
     "id": "motion.BottomSheetDrawerReveal",
     "domain": "motion",
     "category": "general",
@@ -754,6 +767,19 @@
     "tier": "tier-1-universal"
   },
   {
+    "id": "motion.DigitRoll",
+    "domain": "motion",
+    "category": "general",
+    "slug": "DigitRoll",
+    "file": "registry/motion/DigitRoll.tsx",
+    "metaFile": "registry/motion/DigitRoll.meta.json",
+    "sha256": "cfc537f87ac50df5e034b03557e98a008937ee459a2e193710fbde13315c3bbb",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
     "id": "motion.DualEngineCard",
     "domain": "motion",
     "category": "general",
@@ -762,6 +788,19 @@
     "metaFile": null,
     "sha256": "ae1f811b83c97ff32b000b59e4d0aefaaf0c76bd3f30096fe4607461be3f9fd2",
     "hasProgressProp": false,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
+    "id": "motion.DustField",
+    "domain": "motion",
+    "category": "general",
+    "slug": "DustField",
+    "file": "registry/motion/DustField.tsx",
+    "metaFile": "registry/motion/DustField.meta.json",
+    "sha256": "3c3e46b54ea0b8705dd703faf033d9fa325d494c906907759dfaa284ce8bd06b",
+    "hasProgressProp": true,
     "locked": false,
     "status": "draft",
     "tier": "tier-1-universal"
@@ -1425,6 +1464,19 @@
     "metaFile": null,
     "sha256": "b0521f5fbdfa373ce23039530c0d4874014db2bc3578a6bb96b1a4344c792da9",
     "hasProgressProp": false,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
+    "id": "motion.SpotlightSweep",
+    "domain": "motion",
+    "category": "general",
+    "slug": "SpotlightSweep",
+    "file": "registry/motion/SpotlightSweep.tsx",
+    "metaFile": "registry/motion/SpotlightSweep.meta.json",
+    "sha256": "fb6a8268dee157b12a3526e8408f23b3124ac51ba882db47c06be0dde34e2015",
+    "hasProgressProp": true,
     "locked": false,
     "status": "draft",
     "tier": "tier-1-universal"
