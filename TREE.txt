@@ -155,6 +155,9 @@ CAPITAL-RESOURCES/
 │           └── FEFCO_0215_TUCK.json
 ├── Restore/
 ├── scripts/
+│   ├── tools/
+│   │   ├── exposure_check.py
+│   │   └── layout_qa_probe.mjs
 │   ├── generate_repo_tree.py
 │   ├── harvest_projects.mjs
 │   ├── pull_capital.mjs

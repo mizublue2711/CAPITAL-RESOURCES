@@ -7,6 +7,11 @@
   "scripts": {
     "sync": "node scripts/sync_capital.mjs",
     "harvest": "node scripts/harvest_projects.mjs",
-    "pull": "node scripts/pull_capital.mjs"
+    "pull": "node scripts/pull_capital.mjs",
+    "tree": "python3 scripts/generate_repo_tree.py",
+    "guard:check": "python3 scripts/verify_commit_whitelist.py",
+    "qa:layout": "node scripts/tools/layout_qa_probe.mjs",
+    "qa:exposure": "python3 scripts/tools/exposure_check.py",
+    "qa:check": "npm run qa:layout && npm run qa:exposure"
   }
 }
