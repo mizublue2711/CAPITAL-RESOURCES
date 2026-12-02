@@ -28,6 +28,8 @@ CAPITAL-RESOURCES/
 │   │       ├── FrostedMetricCapsule.meta.json
 │   │       ├── FrostedMetricCapsule.tsx
 │   │       ├── InvertedSubStructureModule.ts
+│   │       ├── MacBookPro3DStage.meta.json
+│   │       ├── MacBookPro3DStage.tsx
 │   │       ├── MatteBasaltPedestal.meta.json
 │   │       ├── MatteBasaltPedestal.tsx
 │   │       ├── MetropolisScene.ts

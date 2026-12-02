@@ -2,23 +2,22 @@
   "$schema": "./config/schemas/state.schema.json",
   "project": "CAPITAL-RESOURCES",
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T09:45:00Z",
+  "lastUpdated": "2026-12-02T10:15:00Z",
   "currentTask": {
-    "directiveId": "DIR-HARVEST-FINAL-TOOLING-TYPO-BATCH4-026",
-    "assignedWorker": "AI Worker (Cline)",
-    "phase": "PHASE_4_HARVEST_FINAL_TOOLING_AND_TYPO",
+    "directiveId": "DIR-MOLD-3D-MACBOOK-STAGE-027",
+    "phase": "PHASE_MOLD_3D_MACBOOK_PRO_STAGE",
     "status": "COMPLETED",
-    "activeBranch": "feat/tooling-typo-transitions-batch4",
+    "activeBranch": "feat/3d-macbook-stage",
     "completedSteps": [
-      "BATCH_1_INTEGRATE_LAYOUT_QA_AND_EXPOSURE_CHECK",
-      "BATCH_2_MOLD_4_CORE_MOTION_PRIMITIVES",
-      "BATCH_3_MOLD_PROCEDURAL_SHADERS_AND_3D_DEVICE_STAGE",
-      "MOLD_PIPELINE_TOOLS_AND_3_ADVANCED_MOTION_BLOCKS",
-      "ATTACH_COMPANION_METAS_AND_TIER_CLASSIFICATION",
-      "SYNC_SHA256_AND_VERIFY_QA_GATES",
+      "BATCH_1_QA_GATES",
+      "BATCH_2_MOTION_PRIMITIVES",
+      "BATCH_3_PROCEDURAL_SHADERS",
+      "BATCH_4_FINAL_TOOLING_AND_TYPO",
+      "MOLD_MACBOOK_PRO_3D_COMPONENT_AND_META",
+      "SYNC_SHA256_AND_RUN_QA_GATES",
       "UPDATE_TREE_AND_MERGE_MAIN"
     ],
-    "currentStep": "ALL_4_BATCHES_DELIVERED",
+    "currentStep": "MACBOOK_PRO_3D_STAGE_DELIVERED",
     "pendingSteps": [],
     "pendingApprovals": {
       "requiresHumanReview": false,
@@ -31,6 +30,8 @@
     "strictZeroBrandIp": true
   }
 }
+
+
 
 
 

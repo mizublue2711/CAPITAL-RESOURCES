@@ -208,6 +208,19 @@
     "tier": "tier-1-universal"
   },
   {
+    "id": "3d.MacBookPro3DStage",
+    "domain": "3d",
+    "category": "general",
+    "slug": "MacBookPro3DStage",
+    "file": "registry/3d/general/MacBookPro3DStage.tsx",
+    "metaFile": "registry/3d/general/MacBookPro3DStage.meta.json",
+    "sha256": "dffc33788d534d17f391d0c9ac0965256b67a596176cca2d93cfeece7dad587d",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
     "id": "3d.MatteBasaltPedestal",
     "domain": "3d",
     "category": "general",
