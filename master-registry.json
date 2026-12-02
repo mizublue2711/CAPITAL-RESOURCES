@@ -9,7 +9,8 @@
     "sha256": "6100bff1f86c3335f3dfa090ac90480d0daf2ad07e33341dfef2656a1b0bfece",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.Act2GlassmorphicAssembly",
@@ -21,7 +22,8 @@
     "sha256": "365cdd77a5c52b26c3513d04913168ebcd7b92e8cc2e14664ba28a4e3c9b18c7",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.Act3MatrixPrecision",
@@ -33,7 +35,8 @@
     "sha256": "9a5ad6066d4c69a9a4ceb56d0ffc07bf4e7173de764362b173a27d413462c1b6",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.Act4HyperspaceTunnel",
@@ -45,7 +48,8 @@
     "sha256": "27de939aee6073691029ada3f3b018292e83197387dbb4edb90d40f32470493e",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.Act5PlexusNetwork",
@@ -57,7 +61,8 @@
     "sha256": "eaac90df7cd863390ba9bed30cfbb14a3cb671bca1fe82ff6ae7b5d1995b9c63",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.App",
@@ -69,7 +74,8 @@
     "sha256": "b86ebabfdf5f2996193b60fb451570944a8cd2991727bd320d2738a6b4cd8bb5",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.ArchitectureEnvironment",
@@ -81,7 +87,8 @@
     "sha256": "51db5360a78accb7c0b39025721d3219c0bca3321d4087e6bdc69b67495739dc",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.CircularHaloMirror",
@@ -93,7 +100,8 @@
     "sha256": "a641dd4d32019645a035796640fb1d5f1391249b77435d2d5cf56c861e28beff",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.constants",
@@ -105,7 +113,8 @@
     "sha256": "49fce23a0351917102db97b90cac3d2297b498222e012187a160d774348de522",
     "hasProgressProp": true,
     "locked": true,
-    "status": "approved"
+    "status": "approved",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.ControlDock",
@@ -117,7 +126,8 @@
     "sha256": "87da486a816553d38555c703b9749817e459898a10c00a1590b7a2e6fe679bd7",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.CourtyardEnvironment",
@@ -129,7 +139,8 @@
     "sha256": "8e822d0dd7ada9818f9c97b0f7adde3a8ea604690d8cc7f7dddb96729dc482f2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.DataVectorArcsModule",
@@ -141,7 +152,8 @@
     "sha256": "d93836a3adcda801b17c6230d388337d13f41f5b596b2a708da8aa19b7308c69",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.DigitalPlumbingSwarm",
@@ -153,7 +165,8 @@
     "sha256": "c4767e149920fc0f25a634157be8ebcff1bdf7d1718ed0832d69f2896ceb40ad",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.DynamicBoxEngine",
@@ -165,7 +178,8 @@
     "sha256": "468288a6d4f4fa14fab66af0730792631e02daf07727aad7489871a6055c1aca",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.FrostedMetricCapsule",
@@ -177,7 +191,8 @@
     "sha256": "d47f3de1b8a6fc9d0f2e42be2e23ecdd6ef45acd6883e9a2fe3941b89fbd9437",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.InvertedSubStructureModule",
@@ -189,7 +204,8 @@
     "sha256": "91eb649eb077f387006fbaa624546d6611963a0d92cce94e81fa01f51280229b",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.MatteBasaltPedestal",
@@ -201,7 +217,8 @@
     "sha256": "5332ebe100550229eaaf53189a654060281bd891fbea522efa77f86fcdbfc3d3",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.MetropolisScene",
@@ -213,7 +230,8 @@
     "sha256": "ee235ed55f7d95e2413817daf3bea5f446e5d695ea8edb4e261236b5a5e5e2fc",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.Monolith3DNode",
@@ -225,7 +243,8 @@
     "sha256": "06c39cac4649ef0b3aa7cfa4d3e05d9b651fce87fa28195f99f6cfc409dda3f2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.monolithModel",
@@ -237,7 +256,8 @@
     "sha256": "019a418dcc693ec28765dd68002768517c9983e069d2f10c1cfd4ba0a75f9a77",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.ObsidianIkebanaBranch",
@@ -249,7 +269,8 @@
     "sha256": "48501ebd04209d6e0793aaa48de7ceabceebf85e841771d308402210c2091a52",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.PackagingViewport",
@@ -261,7 +282,8 @@
     "sha256": "f71c177b392207e38031e128006969e55a0846b3a9a64f7ae05afe31987dafb3",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.PhoneScreen3D",
@@ -273,7 +295,8 @@
     "sha256": "34780db8c2f62f8a37c35f51c63d310fde4eb45a9f19742f2b7707ef60af9b0d",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.PlumbingModules",
@@ -285,7 +308,8 @@
     "sha256": "1e82f7ab3a84fb37210c150f60e38d7b4f4960c8615080ef1dd0be64363d0227",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.PointCloudCanvas",
@@ -297,7 +321,8 @@
     "sha256": "9a9e2bddb953da1fecf27c8ff74091f9ebf9f0cb0dc828dd90230655faf853ae",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.PresentationEngine",
@@ -309,7 +334,8 @@
     "sha256": "46159833e03548a37a400fe52738f3b70e88abc90991326013333757fa97e3aa",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.proceduralBoxTextures",
@@ -321,7 +347,8 @@
     "sha256": "5d9751dade4c235928428024454d5cf3acb7d723936302ec9868efd4e0723e6a",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.proceduralTextures",
@@ -333,7 +360,8 @@
     "sha256": "08d4528faf9923171ae638300f1d43e8706458b84a5b6ec4100249caf3ee5568",
     "hasProgressProp": false,
     "locked": true,
-    "status": "approved"
+    "status": "approved",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.RobotArmScene",
@@ -345,7 +373,8 @@
     "sha256": "dd3325c0a1fb786a66bb2d6f7ba3bbe9bf1e74e3fc3629e9045f685ea75a4cad",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.route",
@@ -357,7 +386,8 @@
     "sha256": "8e24a2d51b8f43c5f900d835d643d43cce976a6abb3ed17e08d02fc119631342",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.scene-module",
@@ -369,7 +399,8 @@
     "sha256": "0ce575458ace4bcce9e6348f6d3fbf50356a1ff2a94476da1fa8d96399161a62",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.SceneController",
@@ -381,7 +412,8 @@
     "sha256": "962f19b047f2f34ae46446153ba7443010aa565c623f92f8623da929455cd6be",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.showcase-projects",
@@ -393,7 +425,8 @@
     "sha256": "59663924ceeccd97cbd5304393ae6e4c3e058faef5150c11b78693f7ab20f2cc",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.showcase.en",
@@ -405,7 +438,8 @@
     "sha256": "125442b86c8b60858116526d9d36efab3d073577afd4e282fafc67739eb71a32",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.spatialInspectorCard",
@@ -417,7 +451,8 @@
     "sha256": "fbe14399845f536800065b4a39c06e720615f8ef444b3845ecf5e74acc8fe0bd",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.studioAstGenerator",
@@ -429,7 +464,8 @@
     "sha256": "a9e696bff5487d2032b67df07602bacb39b9e30706d174f1bac6df59e0f0dd8d",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.ThreeHookCanvas",
@@ -441,7 +477,8 @@
     "sha256": "66851aba56918696085e536c7517c4372e6d71d37ba92abbb8a990e928c2f3d0",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.translations",
@@ -453,7 +490,8 @@
     "sha256": "155dce75af8ca20988b056c2dc56ea7c97f3955dd219c956d3c006ebb8692907",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.types",
@@ -465,7 +503,8 @@
     "sha256": "3ac47e02fe861843c3cd59b4fe128c2b76adee667ea6b8ba6541ce4ba4773995",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "3d.ViewportOverlay",
@@ -477,7 +516,8 @@
     "sha256": "7d3e8a1bbfc07bcba1795b15d8f45e9680a84715c9cd7ef57c2454d282beda58",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "banner-ui.banner-keepsake-suite",
@@ -489,7 +529,8 @@
     "sha256": "718bbd26c5f07b4238a6300d602cfa833d1b91bddc742db929da166173bd9b79",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.AgentWorkbenchTopology",
@@ -501,7 +542,8 @@
     "sha256": "aa93034f3805eca1be2c98224637c91511af65662b900ba8ca60a5634f5a9a19",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.AnomalousNoiseField",
@@ -513,7 +555,8 @@
     "sha256": "975f155f6d0690d3887c5bae3846a5436072646721615dc932e53bdee2a8195c",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.AppMockup3D",
@@ -525,7 +568,8 @@
     "sha256": "fe77aaf9ba04d31bf244eb04fa749fcc08fcc7b31296184260d0fd67eb665bc6",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ArtificialCraftScene",
@@ -537,7 +581,8 @@
     "sha256": "470e80e71ee14ab5cae6117ba3f4a57fe27302521f5e87baa02e518498f678b0",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.AutomationCockpit",
@@ -549,7 +594,8 @@
     "sha256": "5b842531ee4253c5ab303ab516d2830c2696d468aadf7688eb9fdc949d3dc830",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.BackToTop",
@@ -561,7 +607,8 @@
     "sha256": "2baca9cf4d552f32d42e280620a2d129fc8dfa7583c7b4d5a3d465e46920161d",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.BatchProductionModal",
@@ -573,7 +620,8 @@
     "sha256": "49e8e76062da67c3057191fdef28c73b02f53930640452e615cbcd8c1265204e",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.BentoGrid",
@@ -585,7 +633,8 @@
     "sha256": "af4695e85fdea6fea8e37aa94a52cd65b210d683c1d4cc0367042c89581f69d9",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.BentoGrid3D",
@@ -597,7 +646,8 @@
     "sha256": "c859919c3e1bc83c7ad486c0f794fd7bd454f07918395d895707e273f75edbce",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.BlueprintLibrary",
@@ -609,7 +659,8 @@
     "sha256": "ac65546b6ef41324376af3c642080637e3d9b98bcef08a1478e3a0586f33b0a2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.BottomSheetDrawerReveal",
@@ -621,7 +672,8 @@
     "sha256": "850ac4dc28444d03a35d35d81dc801907753d7ca9bb1d17622723ccfa6ec83c7",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.BrutalistLogo",
@@ -633,7 +685,8 @@
     "sha256": "4f3728a7d76888656ec28863e5a300a823449caf562834016e17d0113de4d415",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ChaiDynamicSubtitle",
@@ -645,7 +698,8 @@
     "sha256": "8dbca188459bc7eeabb6c8292ba4cb3704c0194b4cf370085bc7c4eefb5f8c54",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ChaiTopBanner",
@@ -657,7 +711,8 @@
     "sha256": "b0ab08df2c31e4ccf3cca9214687305d7395f0d2930d771d2ec121d53099d196",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.CraftStudioConfigurator",
@@ -669,7 +724,8 @@
     "sha256": "cb8e3e0a04e5719d6051c579c64fb37d0a38da9a955b661d3ce2a9ff8d8c894b",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.CyberneticHUDLayer",
@@ -681,7 +737,8 @@
     "sha256": "0cbdb095ab70340781cdf7b20f1e4a48b6c9ee5515f080fee399a9159f5e8490",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.CyberpunkMatrixBg",
@@ -693,7 +750,8 @@
     "sha256": "10345723750ee56850d712c6e7cbfb36b44aaad9ac7a1f53f0914fa6fc588322",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.DualEngineCard",
@@ -705,7 +763,8 @@
     "sha256": "ae1f811b83c97ff32b000b59e4d0aefaaf0c76bd3f30096fe4607461be3f9fd2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.DynamicSectionRenderer",
@@ -717,7 +776,8 @@
     "sha256": "4cb62dfd9a7ee8e3e71c8dbb37053813d47ecec9e6ad72f0ccb0b09bb43131f2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ExpandingAccordionGrid",
@@ -729,7 +789,8 @@
     "sha256": "79e480b236e4b5ad2c67a3ffc17509b3ff1e8f382713ef0406f65ef24ffc4390",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.Experts",
@@ -741,7 +802,8 @@
     "sha256": "c3ca5ad33dace1e2a3b898255643c02ecbfc27994d30dae420dd29e49e010ba1",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.FxHandover_PhoneBurst",
@@ -753,7 +815,8 @@
     "sha256": "15a7d0c47ebf530fbb154723ebe6fae3fbb9b4ee63da766423072850b129ede1",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.FxMascotRunTrail",
@@ -765,7 +828,8 @@
     "sha256": "6f20d8b9023b487182a121ac4775154112ee47eb16bc83bd81c2b6835e692761",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.FxScholarship_CoinExplosion",
@@ -777,7 +841,8 @@
     "sha256": "9017abf06dd97732e96b8bba74d45420da971f1ebe2149559f74caf7b526b095",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.FxStudy_IdeaPop",
@@ -789,7 +854,8 @@
     "sha256": "de35fab72dcf912c52cae8f0b92df3e25fde2fdcb59c773747f6146b27dfb7ae",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.HeadlessSwarmSection",
@@ -801,7 +867,8 @@
     "sha256": "726d3d0000b329a2ca533dcdc5d5fad45a784195da49a607c1876870b275686e",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.Hero",
@@ -813,7 +880,8 @@
     "sha256": "edd7b93c756a4bfd1d55680ce167b11904beb94fab3d1360c972a756d79a2080",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.HeroHeadlineStage",
@@ -825,7 +893,8 @@
     "sha256": "c4aca2087314edd30a653888340214b7cbb018384bb7760f901a8189ac95e6d9",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.HolographicBlueprintBg",
@@ -837,7 +906,8 @@
     "sha256": "e1f6afe0fcfcc5c4f0e23fb573d6a22de40583ef5b3b60128c1021a999a1b690",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.HyperdriveGridBg",
@@ -849,7 +919,8 @@
     "sha256": "43d8581be15b588f3f87ec5565cb6260d1f47063a51ac084e6a57fbdbb598b5c",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.HyperspeedWarpBackground",
@@ -861,7 +932,8 @@
     "sha256": "ce678bc47b3c51052eadb85ff3de77139e1be0d4c4eb14ad6626a511d5648c3a",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.InfiniteContinuousLoopScene",
@@ -873,7 +945,8 @@
     "sha256": "b85403ac74fe0f4e0089ac1904441df9b0d677ca29d4f9b059c1dfe4bb197981",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.InteractiveNodeMatrix",
@@ -885,7 +958,8 @@
     "sha256": "098066181730a777fa9baefd05ad5093b323e928561525e8477fcbace3bcfb49",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.IsometricGridBg",
@@ -897,7 +971,8 @@
     "sha256": "57f8e9a899dcf7483801326eb28c54e35a4dbec9164671ae1d5583d1034fd090",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.IsometricMatrix3D",
@@ -909,7 +984,8 @@
     "sha256": "067b3c2625a03651947147253b47b7a1589659e1fa1ec0c11588ae2f6bdd0399",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.KineticStaggerWrapper",
@@ -921,7 +997,8 @@
     "sha256": "7ee1631675ed68f42c735457e57b0f0075e2b1f99c7f87d02a25c65cd5b13f6a",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.KineticTrajectoryLaunch",
@@ -933,7 +1010,8 @@
     "sha256": "6bb054b0b5e43aaf6856341cbfc46cb06613edc6f92b31a2790bd64a6d3ca5e6",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.KineticTypography",
@@ -945,7 +1023,8 @@
     "sha256": "97f76dc5fda43cfa80c21d546468be597a4a8979be745565afb3f7906bd41577",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.KoreanAmbientBackground",
@@ -957,7 +1036,8 @@
     "sha256": "7b018dbfb4f07aef89705ea55e1fb46790ed567169c9284af5026920661e5d2e",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.LegoVideoOrchestrator",
@@ -969,7 +1049,8 @@
     "sha256": "b6092807abfe2caf59a85bdc92a40a855cf60e7136af2fa491d2f7573d5adda2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.LogarithmicShellScene",
@@ -981,7 +1062,8 @@
     "sha256": "d03817df2d5d6896e4bdfd885b4cbac376334031d1e5659892637903fbe70c01",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.LogarithmicSpiral3D",
@@ -993,7 +1075,8 @@
     "sha256": "cffb5170cb8e93deea298c274003c3c2aecce5d8ca717b1e8058cff6bf76b367",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.MacCodeEditor",
@@ -1005,7 +1088,8 @@
     "sha256": "2308b32486c0241a688f384f0d0a17e007440697ab2b9a8324b9fb628ffd28f2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.MarqueeTicker",
@@ -1017,7 +1101,8 @@
     "sha256": "4e2ef28a7947aa63c3ceab87175cc634591760475732d362ed194e55c671761c",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.MasterCompositeScene",
@@ -1029,7 +1114,8 @@
     "sha256": "30556fe94f04de94033ee0012b3f00af97b9f8115f70e00f351b58b0ce72aad7",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.MasterDirectorScene",
@@ -1041,7 +1127,8 @@
     "sha256": "07927c59b83b565e252ba207672b64fd0f1c2620a554abf90374c0548a55ebff",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.MenuSlotSnapBounce",
@@ -1053,7 +1140,8 @@
     "sha256": "0f0b598598656ec015bfe020fec77e3584b07f321d7d36204079973b88726276",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.MetricBadge",
@@ -1065,7 +1153,8 @@
     "sha256": "398f4aac39ad616a0d56c61b2f987c697a98db867e7ef7d3ce0c44bbd668204e",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.Navbar",
@@ -1077,7 +1166,8 @@
     "sha256": "1982963284d7619323e20bb878d0c8fe1e3205aa26d2c9bc4b4c57db1a1f4a13",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.NumberTicker",
@@ -1089,7 +1179,8 @@
     "sha256": "a64457d50b88fb55e477f029081c0b4d582aef4f995b5edd2fca41b01ca7c989",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.OrbitalSwapWrapper",
@@ -1101,7 +1192,8 @@
     "sha256": "118b061d0393a3e07db480b5abca1488c6fd8a6383eef0946cebb8caf70bff53",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ParticleTunnelBg",
@@ -1113,7 +1205,8 @@
     "sha256": "cf7a0d2f384761ebf6350c1737207d593246e1e69af543f5e307368fd6b02cb2",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.PerspectiveCard",
@@ -1125,7 +1218,8 @@
     "sha256": "cfe500cdb0e0bc3cd1916c61b95c6604cac84baebd04e3fb7503b071b74d53f1",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.PreloaderStage",
@@ -1137,7 +1231,8 @@
     "sha256": "b1114346e52b90c710fdee3ddb633db0d63d6ae4c7f273cad4b702754bffd6a7",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.PropAnimatedHeroPhone",
@@ -1149,7 +1244,8 @@
     "sha256": "b2c551113e5188c8984ef7f0b6a3eeed21ea7e2954bb4da510c17c7db8dcef02",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.PropChalkboardMath",
@@ -1161,7 +1257,8 @@
     "sha256": "16d8c947331356b91ccd8a2b88780ccedd5a37d479e8486d0847ccd3fd3d6de2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.PropPhoneScreenUI",
@@ -1173,7 +1270,8 @@
     "sha256": "c4fe3e29331cb002e6c80a03b7985f7d327e683f2c5efd3db135a1aa11518aca",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.PropScholarshipCounter",
@@ -1185,7 +1283,8 @@
     "sha256": "20ce2357028aa7011c13241ad6e2196814d222b9af8e689bba927a42471cec49",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.PylonIllustrationStage",
@@ -1197,7 +1296,8 @@
     "sha256": "03a0710d830cb6d4d54bf1b969662fc5e3897cb4ef71b555af1977a9c725f852",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.QuantumWaveformBg",
@@ -1209,7 +1309,8 @@
     "sha256": "ead876ab1f3c059fa411511fd74e16c11e25f58888d4316e8c09d138494877d6",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.RemotionAdapter",
@@ -1221,7 +1322,8 @@
     "sha256": "1099855bc3e2f66bde991366fa2062fad2cb8bf20d1382fea18260959afc2740",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.RubikCube3D",
@@ -1233,7 +1335,8 @@
     "sha256": "bebacf87167bf0cf5221f50afbbc4adc98f22d239e91b6f6b4a91c987735d57e",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.Scene3ActiveLoop",
@@ -1245,7 +1348,8 @@
     "sha256": "5a0f5a81871c394c16d322b2aa1f98ca58d9beda67034632fca46c168c0480ef",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ScrollDirectorSection",
@@ -1257,7 +1361,8 @@
     "sha256": "572615e61845fb32b3e59cd95c4b1ac6649e4cd016019ef13061d5918befad1e",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.Seq2_ClassroomHandover",
@@ -1269,7 +1374,8 @@
     "sha256": "06723a35a756504f6f5ed05067f9b11471a516ff4955afba542be51837b5ce8e",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.Seq6_FintechCelebration",
@@ -1281,7 +1387,8 @@
     "sha256": "d889c33cd69fe9d0dc3a62c8e955e2dd0ddce0696a9aff81e39c34de0c73bcf0",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ShowcasePage",
@@ -1293,7 +1400,8 @@
     "sha256": "a296ef98c8f743815e69eb948adaae43d5c09d256e97d62f74f164bda2b9c621",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ShowcaseProjectCard",
@@ -1305,7 +1413,8 @@
     "sha256": "7cd44a7db429e12bc51932648d87c1d9ec90d0e39bc55883068884a5934b7bda",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.SpatialCameraDolly",
@@ -1317,7 +1426,8 @@
     "sha256": "b0521f5fbdfa373ce23039530c0d4874014db2bc3578a6bb96b1a4344c792da9",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.SpringBurstWrapper",
@@ -1329,7 +1439,8 @@
     "sha256": "ca6f36b1660c10f745ec4e1b49e531c719b660449cd1b9b35e4b6723c6b79236",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.StandaloneLabSection",
@@ -1341,7 +1452,8 @@
     "sha256": "d75dd1e586d6299b897c139eb3abc9310c8843edab62162431c111bd7c7715e2",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.StickyStackContainer",
@@ -1353,7 +1465,8 @@
     "sha256": "f12b9b3df50525e9e2f84d346217e7b694f38e940602cb8c3c34b14d238fc912",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.StudyGearConvergenceScene",
@@ -1365,7 +1478,8 @@
     "sha256": "069c01cf23f49c27d3a6d78fb583d69e41edeebc86ae661db18d188c0147882c",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.SwissGridHUD",
@@ -1377,7 +1491,8 @@
     "sha256": "22a52126ceadde674958d1ff75349648a18692182864bed0c488fae9f96a46b1",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.TextReveal",
@@ -1389,7 +1504,8 @@
     "sha256": "c7d4522ba79c42dd7c3a1380d974fa9a2e45a973958dd2a7339e37f2732371c7",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.Transitions",
@@ -1401,7 +1517,8 @@
     "sha256": "3e6e01ae0fd61e3920dd57fdd50ff3d5353301d04588f575bb8b88a5d14e255e",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.VolumetricFogHUD",
@@ -1413,7 +1530,8 @@
     "sha256": "03336b9b514637f8e7c401ea1118624ba6f91d0552f4b55ab3038d3bed6f4128",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.VortexSuckWrapper",
@@ -1425,7 +1543,8 @@
     "sha256": "5949a81ce263346e70830f46c862a731c0b0fad72530fba6d3349183767d16ad",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.WebsiteShowcase",
@@ -1437,7 +1556,8 @@
     "sha256": "6eb16f18cab43a92adac475dd8e4045915378428fbdea23d4bf12c4dedc4eadd",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.WorkflowCarousel3D",
@@ -1449,7 +1569,8 @@
     "sha256": "87ded9df7c84ddfef566a1d117a34ee2b10191f2f97ae44ece25b9c9ea7b3718",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.WorkflowSvgCanvas",
@@ -1461,7 +1582,8 @@
     "sha256": "f49d631979cfea97e31e86554faf7f9e6f5b22390cc109c8bcdbafd279aa4523",
     "hasProgressProp": true,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "motion.ZeroGFloatWrapper",
@@ -1473,7 +1595,8 @@
     "sha256": "eaf189f14ad476883f8558b2d42fd72519321c4b795359f77f4b855ca649e5c7",
     "hasProgressProp": false,
     "locked": false,
-    "status": "draft"
+    "status": "draft",
+    "tier": "tier-1-universal"
   },
   {
     "id": "topologies.box_topology.schema",
@@ -1485,7 +1608,8 @@
     "sha256": "f3ab42c7a2e960cbf12eb3a4682e76ce5a0c17c6e4392383bd772c059e1c874d",
     "hasProgressProp": false,
     "locked": true,
-    "status": "approved"
+    "status": "approved",
+    "tier": "tier-1-universal"
   },
   {
     "id": "topologies.FEFCO_0201_RSC",
@@ -1497,7 +1621,8 @@
     "sha256": "e69c48a1ab74031d299b4a0b6b8e3a948159b1852eb5ff7589914f7a83cf060b",
     "hasProgressProp": false,
     "locked": true,
-    "status": "approved"
+    "status": "approved",
+    "tier": "tier-1-universal"
   },
   {
     "id": "topologies.FEFCO_0215_TUCK",
@@ -1509,6 +1634,7 @@
     "sha256": "e7af767051eb072004c061a496dd92bfdd7f20c5e7e71203203650c3410ec7b5",
     "hasProgressProp": false,
     "locked": true,
-    "status": "approved"
+    "status": "approved",
+    "tier": "tier-1-universal"
   }
 ]

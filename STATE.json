@@ -2,20 +2,20 @@
   "$schema": "./config/schemas/state.schema.json",
   "project": "CAPITAL-RESOURCES",
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T07:35:00Z",
+  "lastUpdated": "2026-12-02T08:25:00Z",
   "currentTask": {
-    "directiveId": "DIR-HARVEST-GUARDRAILS-BATCH1-021",
+    "directiveId": "DIR-UPGRADE-SYNC-DUAL-TIER-GSAP-023",
     "assignedWorker": "AI Worker (Cline)",
-    "phase": "PHASE_1_QA_TOOLING_INTEGRATION",
+    "phase": "UPGRADE_SYNC_DUAL_TIER_GSAP",
     "status": "COMPLETED",
-    "activeBranch": "feat/guardrails-qa-tools-batch1",
+    "activeBranch": "main",
     "completedSteps": [
-      "BUILD_LAYOUT_QA_AND_EXPOSURE_CHECK_SCRIPTS",
-      "UPDATE_WHITELIST_AND_NPM_SCRIPTS",
-      "SIMULATE_HOOK_AND_VERIFY_ZERO_COMMIT_LEAK",
-      "UPDATE_TREE_AND_MERGE"
+      "UPGRADE_SYNC_CAPITAL_SCRIPT",
+      "VERIFY_EXISTING_SYNC_ZERO_REGRESSION",
+      "RUN_TEST_CASE_A_AND_B",
+      "UPDATE_TREE_WHITELIST_AND_COMMIT"
     ],
-    "currentStep": "PHASE_1_COMPLETED",
+    "currentStep": "PHASE_COMPLETED",
     "pendingSteps": [],
     "pendingApprovals": {
       "requiresHumanReview": false,

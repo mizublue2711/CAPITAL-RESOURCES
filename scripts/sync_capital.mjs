@@ -15,11 +15,52 @@ const DOMAINS = ['3d', 'motion', 'banner-ui', 'topologies', 'themes'];
 const VALID_EXTENSIONS = new Set(['.tsx', '.ts', '.json']);
 const UNLOCK_FLAG = '--unlock-token=HUMAN_APPROVED';
 
-const GSAP_PATTERN = /\bfrom\s+['"]gsap(?:\/[^'"]*)?['"]|\brequire\s*\(\s*['"]gsap(?:\/[^'"]*)?['"]\s*\)|\bgsap\s*\./;
+const GSAP_USAGE_PATTERN = /(from\s+['"]gsap(?:\/[^'"]*)?['"]|require\(['"]gsap(?:\/[^'"]*)?['"]\)|\bgsap\.)/;
+const GSAP_CLEANUP_PATTERN = /(ctx\.revert|\.revert\(|killTweensOf|\.kill\(\))/;
+const GLOBAL_DOM_POLLUTION_PATTERN = /trigger:\s*['"](body|html|window)['"]|document\.body/;
 const PROGRESS_PROP_PATTERN = /progress\s*[?:]/;
 
 function normalizePath(p) {
   return p.split(path.sep).join('/');
+}
+
+function enforceDualTierGsapGuardrail(id, code, meta, entry) {
+  const hasGsapUsage = GSAP_USAGE_PATTERN.test(code);
+
+  if (hasGsapUsage) {
+    const isTier2 = Boolean(meta && (meta.tier === 'tier-2-kinetic' || meta.motionEngine === 'gsap'));
+
+    if (!isTier2) {
+      console.error(`\n🚨 [FORBIDDEN_GSAP_DETECTED]: Linh kiện '${id}' sử dụng GSAP nhưng không khai báo "tier": "tier-2-kinetic" trong .meta.json.`);
+      console.error(`👉 Khắc phục: Nếu đây là component timeline/morphing cao cấp, hãy thêm '"tier": "tier-2-kinetic"' vào companion .meta.json và tuân thủ Sandbox Contract.`);
+      process.exit(1);
+    }
+
+    // KIỂM TRA HỢP ĐỒNG CÁCH LY (THE SANDBOX CONTRACT):
+    // 1. Phải có cơ chế giải phóng bộ nhớ (Lifecycle Cleanup)
+    const hasCleanup = GSAP_CLEANUP_PATTERN.test(code);
+    if (!hasCleanup) {
+      console.error(`\n🚨 [UNSANDBOXED_GSAP_DETECTED]: Linh kiện Tier-2 '${id}' thiếu cơ chế dọn dẹp bộ nhớ (Lifecycle Cleanup).`);
+      console.error(`👉 Yêu cầu: Bắt buộc sử dụng gsap.context() kèm ctx.revert() hoặc hàm destroy() để chống rò rỉ bộ nhớ.`);
+      process.exit(1);
+    }
+
+    // 2. Cấm can thiệp DOM toàn cục ngoài phạm vi component
+    const touchesGlobalDom = GLOBAL_DOM_POLLUTION_PATTERN.test(code);
+    if (touchesGlobalDom) {
+      console.error(`\n🚨 [GLOBAL_POLLUTION_DETECTED]: Linh kiện Tier-2 '${id}' can thiệp trực tiếp vào DOM toàn cục (window/body).`);
+      console.error(`👉 Yêu cầu: Toàn bộ animation GSAP phải được khoanh vùng bên trong containerSelector của chính component.`);
+      process.exit(1);
+    }
+
+    // Hợp lệ: Ghi nhận trạng thái vào registry entry
+    entry.tier = 'tier-2-kinetic';
+    entry.motionEngine = 'gsap';
+    entry.sandboxCompliant = true;
+  } else {
+    // Mặc định cho các component không dùng runtime ngoài
+    entry.tier = meta?.tier || 'tier-1-universal';
+  }
 }
 
 // 2. Đọc master-registry.json hiện tại (nếu có) vào Map để bảo toàn locked và status
@@ -91,10 +132,6 @@ for (const domain of DOMAINS) {
             const fileText = fileBuffer.toString('utf-8');
             const sha256 = crypto.createHash('sha256').update(fileBuffer).digest('hex');
 
-            if (GSAP_PATTERN.test(fileText)) {
-              violations.push({ id, file: relPath, reason: 'FORBIDDEN_GSAP_DETECTED' });
-            }
-
             const prevItem = existingMap.get(id);
             const isLocked = prevItem?.locked === true;
             if (isLocked && prevItem.sha256 && prevItem.sha256 !== sha256 && !hasUnlockToken) {
@@ -102,7 +139,7 @@ for (const domain of DOMAINS) {
             }
 
             const hasProgressProp = PROGRESS_PROP_PATTERN.test(fileText);
-            items.push({
+            const entryObj = {
               id,
               domain,
               category,
@@ -113,7 +150,12 @@ for (const domain of DOMAINS) {
               hasProgressProp,
               locked: isLocked,
               status: prevItem?.status ?? 'draft'
-            });
+            };
+
+            // Rào chắn 1: Dual-Tier GSAP Guardrail
+            enforceDualTierGsapGuardrail(id, fileText, metaData, entryObj);
+
+            items.push(entryObj);
           }
         } catch (err) {
           console.warn(`[WARN] Lỗi khi đọc meta ${metaPath}: ${err.message}`);
@@ -168,13 +210,17 @@ for (const domain of DOMAINS) {
     // Tính mã băm SHA-256
     const sha256 = crypto.createHash('sha256').update(fileBuffer).digest('hex');
 
-    // Rào chắn 1: Cấm GSAP
-    if (GSAP_PATTERN.test(fileText)) {
-      violations.push({
-        id,
-        file: relPath,
-        reason: 'FORBIDDEN_GSAP_DETECTED'
-      });
+    // 5. Kiểm tra file <slug>.meta.json đi kèm trước khi quét rào chắn
+    const companionMetaPath = path.join(path.dirname(fullPath), `${slug}.meta.json`);
+    let metaFile = null;
+    let companionMeta = null;
+    if (fs.existsSync(companionMetaPath)) {
+      metaFile = normalizePath(path.relative(ROOT_DIR, companionMetaPath));
+      try {
+        companionMeta = JSON.parse(fs.readFileSync(companionMetaPath, 'utf-8'));
+      } catch (err) {
+        console.warn(`[WARN] Lỗi khi đọc companion meta ${companionMetaPath}: ${err.message}`);
+      }
     }
 
     // Rào chắn 2: Prototype Lockdown
@@ -190,13 +236,6 @@ for (const domain of DOMAINS) {
       });
     }
 
-    // 5. Kiểm tra file <slug>.meta.json đi kèm
-    const companionMetaPath = path.join(path.dirname(fullPath), `${slug}.meta.json`);
-    let metaFile = null;
-    if (fs.existsSync(companionMetaPath)) {
-      metaFile = normalizePath(path.relative(ROOT_DIR, companionMetaPath));
-    }
-
     // Kiểm tra regex hasProgressProp
     const hasProgressProp = PROGRESS_PROP_PATTERN.test(fileText);
 
@@ -204,7 +243,7 @@ for (const domain of DOMAINS) {
     const locked = isLocked;
     const status = prevItem?.status ?? 'draft';
 
-    items.push({
+    const entryObj = {
       id,
       domain,
       category,
@@ -215,7 +254,12 @@ for (const domain of DOMAINS) {
       hasProgressProp,
       locked,
       status
-    });
+    };
+
+    // Rào chắn 1: Dual-Tier GSAP Guardrail
+    enforceDualTierGsapGuardrail(id, fileText, companionMeta, entryObj);
+
+    items.push(entryObj);
   }
 }
 
@@ -235,13 +279,18 @@ items.sort((a, b) => a.id.localeCompare(b.id));
 // Ghi ra master-registry.json
 fs.writeFileSync(MASTER_REGISTRY_PATH, JSON.stringify(items, null, 2) + '\n', 'utf-8');
 
-// Thống kê theo domain
+// Thống kê theo domain và tier
 const byDomain = {
   '3d': 0,
   'motion': 0,
   'banner-ui': 0,
   'topologies': 0,
   'themes': 0
+};
+
+const byTier = {
+  'tier-1-universal': 0,
+  'tier-2-kinetic': 0
 };
 
 let lockedCount = 0;
@@ -252,6 +301,12 @@ for (const it of items) {
   if (it.locked) {
     lockedCount++;
   }
+  const tierKey = it.tier || 'tier-1-universal';
+  if (byTier[tierKey] !== undefined) {
+    byTier[tierKey]++;
+  } else {
+    byTier[tierKey] = 1;
+  }
 }
 
 // In kết quả tóm tắt dạng JSON gọn ra console
@@ -259,6 +314,7 @@ const summary = {
   ok: true,
   total: items.length,
   byDomain,
+  byTier,
   lockedCount,
   output: path.relative(ROOT_DIR, MASTER_REGISTRY_PATH)
 };
