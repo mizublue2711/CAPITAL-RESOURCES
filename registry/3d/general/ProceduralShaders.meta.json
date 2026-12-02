@@ -1,0 +1,14 @@
+{
+  "id": "3d.ProceduralShaders",
+  "domain": "3d",
+  "category": "shaders",
+  "slug": "ProceduralShaders",
+  "version": "1.0.0",
+  "tier": "tier-1-universal",
+  "type": "GLSL_SHADER_CHUNKS",
+  "capabilities": {
+    "zeroGsap": true,
+    "zeroBrandIp": true,
+    "proceduralMath": true
+  }
+}

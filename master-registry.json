@@ -286,6 +286,19 @@
     "tier": "tier-1-universal"
   },
   {
+    "id": "3d.PhoneDevice3DStage",
+    "domain": "3d",
+    "category": "general",
+    "slug": "PhoneDevice3DStage",
+    "file": "registry/3d/general/PhoneDevice3DStage.tsx",
+    "metaFile": "registry/3d/general/PhoneDevice3DStage.meta.json",
+    "sha256": "80d66054a3fc4c6f97d1f43797c1c1eb86cff4690d894b30a882820cbca1ceb9",
+    "hasProgressProp": true,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
     "id": "3d.PhoneScreen3D",
     "domain": "3d",
     "category": "general",
@@ -345,6 +358,19 @@
     "file": "registry/3d/general/proceduralBoxTextures.ts",
     "metaFile": null,
     "sha256": "5d9751dade4c235928428024454d5cf3acb7d723936302ec9868efd4e0723e6a",
+    "hasProgressProp": false,
+    "locked": false,
+    "status": "draft",
+    "tier": "tier-1-universal"
+  },
+  {
+    "id": "3d.ProceduralShaders",
+    "domain": "3d",
+    "category": "general",
+    "slug": "ProceduralShaders",
+    "file": "registry/3d/general/ProceduralShaders.ts",
+    "metaFile": "registry/3d/general/ProceduralShaders.meta.json",
+    "sha256": "182c583d40cb33752d6d864cb12bb60ef043ebff935d6bc8449d3f2bd649cdd1",
     "hasProgressProp": false,
     "locked": false,
     "status": "draft",

@@ -36,11 +36,15 @@ CAPITAL-RESOURCES/
 │   │       ├── ObsidianIkebanaBranch.meta.json
 │   │       ├── ObsidianIkebanaBranch.tsx
 │   │       ├── PackagingViewport.tsx
+│   │       ├── PhoneDevice3DStage.meta.json
+│   │       ├── PhoneDevice3DStage.tsx
 │   │       ├── PhoneScreen3D.tsx
 │   │       ├── PlumbingModules.ts
 │   │       ├── PointCloudCanvas.tsx
 │   │       ├── PresentationEngine.ts
 │   │       ├── proceduralBoxTextures.ts
+│   │       ├── ProceduralShaders.meta.json
+│   │       ├── ProceduralShaders.ts
 │   │       ├── proceduralTextures.ts
 │   │       ├── RobotArmScene.tsx
 │   │       ├── route.ts
